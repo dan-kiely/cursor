@@ -1,0 +1,26 @@
+---
+description: "Data table / schema reference: what each key table means, its important columns, keys, and gotchas. Apply whenever a task involves querying, modeling, or writing code against the data warehouse or database."
+globs: "**/*.sql, **/models/**, **/migrations/**"
+---
+
+# Data tables reference
+
+Document the tables agents will repeatedly need to query or model against.
+Prefer linking to the actual schema/migration file with `@path/to/file`
+instead of copy-pasting column lists, so this stays accurate as schemas change.
+
+<!--
+Example format — replace with your real tables:
+
+## orders
+- Grain: one row per order line item.
+- Key columns: `order_id` (PK), `customer_id` (FK -> customers.id), `status`,
+  `created_at` (UTC).
+- Gotchas: `status = 'cancelled'` rows are NOT deleted, exclude them from
+  revenue calculations (see `calculations.mdc#revenue`).
+- Canonical schema: @path/to/schema_or_migration_file
+
+## customers
+- Grain: one row per customer account.
+- Key columns: ...
+-->
