@@ -1,0 +1,21 @@
+---
+description: "Business/domain glossary: acronyms, metrics, and terms used across this project. Apply whenever a task involves reporting, analytics, or business logic."
+---
+
+# Business glossary
+
+Fill this in once with the terms people (and agents) keep having to re-explain.
+One entry per term. Keep definitions short; link out to `calculations.mdc` or
+`data-tables.mdc` for anything that needs a formula or schema.
+
+<!--
+Example format — replace with your real terms:
+
+## MRR (Monthly Recurring Revenue)
+Normalized monthly value of all active subscriptions. Excludes one-time
+charges and taxes. Source of truth: `calculations.mdc#mrr`.
+
+## Active user
+A user with at least 1 login event in the trailing 28 days.
+See `data-tables.mdc#users` for the underlying table/columns.
+-->

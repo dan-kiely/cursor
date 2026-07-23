@@ -1,0 +1,23 @@
+---
+description: "Definitions of key metrics/calculations (formulas, worked examples, edge cases). Apply whenever a task involves computing, reporting, or validating a business metric."
+---
+
+# Calculations & metric definitions
+
+For each metric: give the formula, the tables/columns it reads from, and one
+worked example. This is what stops an agent from silently inventing its own
+definition of "revenue" or "churn."
+
+<!--
+Example format — replace with your real metrics:
+
+## revenue <a id="revenue"></a>
+`revenue = sum(orders.amount) where orders.status != 'cancelled'`
+- Grouped by `created_at` (UTC, calendar month) unless stated otherwise.
+- Excludes tax and refunds — see `refunds` table for refund handling.
+- Worked example: for Jan 2026, revenue = sum of `amount` on all `orders`
+  rows with `created_at` in `[2026-01-01, 2026-02-01)` and `status != 'cancelled'`.
+
+## mrr <a id="mrr"></a>
+...
+-->
